@@ -78,7 +78,7 @@ uvicorn app.main:app --host 0.0.0.0 --port 8000
 
 ## 请求示例
 
-GET /api/news?page=1&page_size=20
-GET /api/news/refresh?page_size=20
-GET /api/news/load-more?last_id=100&page_size=20
+GET /api/news?page=1&page_size=20  
+GET /api/news/refresh?page_size=20  
+GET /api/news/load-more?last_id=100&page_size=20  
 ```
